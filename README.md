@@ -1,6 +1,6 @@
 # k-game-animation
 
-K1530 · 动画状态机 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1530 · 动画状态机 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 动画状态机迁移控制器，校验状态范围、合法转移边掩码与过渡混合时长，非法切换保持原状态不变。
 
@@ -11,7 +11,7 @@ K1530 · 动画状态机 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import game_animation;`：
 
 ```sh
-k add kense-labs/k-game-animation --version "^0.1.0"
+k add kense-labs/k-game-animation --version "^0.1.1"
 k lock
 k audit
 ```
