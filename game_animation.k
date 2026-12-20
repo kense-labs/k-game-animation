@@ -1,7 +1,7 @@
 namespace game_animation;
 
 import std;
-import .internal.core;
+import .internal.game_animation_core;
 
 struct AnimMachine {
     state:       i64 = 0,
@@ -31,7 +31,7 @@ fn change_state(m: AnimMachine&, target: i64, blend_ms: i64) -> AnimResult {
     if blend_ms < 0 || blend_ms > 5000 {
         return AnimResult { ok: false, rc: 2, .. };
     }
-    let allowed = core::allowed_targets(m.state);
+    let allowed = game_animation_core::allowed_targets(m.state);
     if ((allowed >> target) & 1) == 0 {
         return AnimResult { ok: false, rc: 3, .. };
     }

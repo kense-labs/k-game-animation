@@ -1,4 +1,4 @@
-namespace core;
+namespace game_animation_core;
 
 import std;
 
