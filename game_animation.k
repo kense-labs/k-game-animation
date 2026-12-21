@@ -16,7 +16,7 @@ struct AnimResult {
     blend_ms: i64  = 0,
 }
 
-fn animation_diagnostic(rc: i64) -> const u8[:] {
+inline fn animation_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_animation_state"; }
     if rc == 2 { return "negative_blend_duration"; }
@@ -24,7 +24,7 @@ fn animation_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn change_state(m: AnimMachine&, target: i64, blend_ms: i64) -> AnimResult {
+inline fn change_state(m: AnimMachine&, target: i64, blend_ms: i64) -> AnimResult {
     if target < 0 || target > 2 || m.state < 0 || m.state > 2 {
         return AnimResult { ok: false, rc: 1, .. };
     }
